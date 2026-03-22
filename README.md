@@ -1,2 +1,2 @@
-# kiki-3603.github.io
+# Ciarán Rogers
 Research homepage
